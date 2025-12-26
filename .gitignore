@@ -1,0 +1,20 @@
+# Fichiers de données volumineux
+data/dvf/ValeursFoncieres-2023.csv
+
+# Fichiers de sortie volumineux
+output/transactions_securisees.csv
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+env/
+.venv/
